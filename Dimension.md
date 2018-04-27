@@ -5,6 +5,6 @@
 ![](https://i.imgur.com/NyewnMS.jpg)
 ![](https://i.imgur.com/yTPZUKE.jpg)
 
-https://www.youtube.com/watch?v=xGEoDLErCpI
+[![](http://img.youtube.com/vi/xGEoDLErCpI/0.jpg)](https://www.youtube.com/watch?v=xGEoDLErCpI)
 
 # Deep Caves
