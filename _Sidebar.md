@@ -6,3 +6,5 @@
 
 * [Dimension](https://github.com/Dragonisser/CobaltMod-2/wiki/Dimension)
   * [Biomes](https://github.com/Dragonisser/CobaltMod-2/wiki/Biomes)
+
+* [Download](https://minecraft.curseforge.com/projects/cobalt-mod-think-blue)
