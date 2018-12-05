@@ -1,6 +1,1 @@
-<details>
-<summary>Blocks</summary>
-* 
-Block A
-Block B
-</details>
+Information about the blocks
