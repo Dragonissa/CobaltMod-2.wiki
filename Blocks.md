@@ -1,4 +1,5 @@
 <details>
 <summary>Blocks</summary>
-* Block A
+- Block A
+- Block B
 </details>
