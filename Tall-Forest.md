@@ -1,0 +1,7 @@
+Given its name due the tall trees in this Biome, its like others on the surface
+
+![](https://prwh.de/minecraft/images/2018-12-05_21.03.14.png)
+
+![](https://prwh.de/minecraft/images/2018-12-05_21.03.24.png)
+
+![](https://prwh.de/minecraft/images/2018-12-05_21.03.58.png)
