@@ -1,4 +1,4 @@
-Given its name due the tall trees in this Biome, its like others on the surface
+Given its name due the tall trees in this Biome, it isn't that much different than others.
 
 ![](https://prwh.de/minecraft/images/2018-12-05_21.03.14.png)
 
