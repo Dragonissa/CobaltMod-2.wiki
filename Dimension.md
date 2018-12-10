@@ -1,4 +1,4 @@
-# Cobaltis
+# Cobaldis
 
 ![](https://i.imgur.com/TerPfr5.jpg)
 ![](https://i.imgur.com/r8rzOsv.jpg)
