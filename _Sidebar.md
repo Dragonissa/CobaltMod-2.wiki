@@ -1,7 +1,7 @@
 * [Home](https://github.com/Dragonisser/CobaltMod-2/wiki)
 
 * [Blocks](https://github.com/Dragonisser/CobaltMod-2/wiki/Blocks)
-
+  * [Nature](https://github.com/Dragonisser/CobaltMod-2/wiki/Blocks-Nature)
 * [Items](https://github.com/Dragonisser/CobaltMod-2/wiki/Items)
 
 * [Dimension](https://github.com/Dragonisser/CobaltMod-2/wiki/Dimension)
