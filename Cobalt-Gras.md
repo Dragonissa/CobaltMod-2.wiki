@@ -2,6 +2,6 @@ Covering the top surface of [Cobaldis](https://github.com/Dragonisser/CobaltMod-
 
 ![](https://prwh.de/minecraft/images/wiki//blocks/nature/cobalt_gras/2019-01-06_23.25.29.png)
 
-There is also a video of the spreading available on [youtube](https://www.youtube.com/watch?v=QXzYo8167kU)
+There is also a video of the spreading available on **[Youtube](https://www.youtube.com/watch?v=QXzYo8167kU)**
 
 To prevent getting attacked by it, you need to wear a least iron boots or better. Leather boots also help, though they only halve the damage of it.
