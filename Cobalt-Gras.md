@@ -1,6 +1,6 @@
 Covering the top surface of [Cobaldis](https://github.com/Dragonisser/CobaltMod-2/wiki/Dimension#cobaldis), this deadly plague kills everything it comes in contact with. Placed anywhere in the Overworld, it quickly chews itself through the landscape, covering the nature with its horrid plague.
 
-[image of block]
+![](https://prwh.de/minecraft/images/wiki//blocks/nature/cobalt_gras/2019-01-06_23.25.29.png)
 
 [gif of spreading]/[video of spreading]
 
