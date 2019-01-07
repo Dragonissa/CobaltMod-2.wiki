@@ -4,7 +4,7 @@
   * [Nature](https://github.com/Dragonisser/CobaltMod-2/wiki/Blocks-Nature)
 * [Items](https://github.com/Dragonisser/CobaltMod-2/wiki/Items)
   * [Tools](https://github.com/Dragonisser/CobaltMod-2/wiki/Items-Tools)
-  * [Materials](https://github.com/Dragonisser/CobaltMod-2/wiki/Items-Tools)
+  * [Materials](https://github.com/Dragonisser/CobaltMod-2/wiki/Items-Materials)
 
 * [Dimension](https://github.com/Dragonisser/CobaltMod-2/wiki/Dimension)
   * [Biomes](https://github.com/Dragonisser/CobaltMod-2/wiki/Biomes)
