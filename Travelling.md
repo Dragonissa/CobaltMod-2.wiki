@@ -1,4 +1,4 @@
-Build the Portal out of "Portal Frames" which can only be found in the Creative Tab due its natural spawning in the Temple.
+Build the Portal out of [Portal Frame](https://github.com/Dragonisser/CobaltMod-2/wiki/Portal-Frame) which can only be found in the Creative Tab. Normally the portal spawns in the Temple, which is why the [Portal Frame](https://github.com/Dragonisser/CobaltMod-2/wiki/Portal-Frame) cant be found naturally.
 ![](https://prwh.de/minecraft/images/wiki/dimension/travelling/2019-01-07_19.20.18.png)
 
 Craft a [Fire Shard](https://github.com/Dragonisser/CobaltMod-2/wiki/Fire-Shard) to lit up the Portal.
